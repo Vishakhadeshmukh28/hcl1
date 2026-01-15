@@ -3,7 +3,7 @@ package Assignment1;
 
 import java.util.Scanner;
 
-public class BasicMathOperations {
+public class BasicMathOperation {
     
     public static int add(int a, int b) {
         int result = a + b;
